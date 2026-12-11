@@ -1,11 +1,11 @@
-# Tiny RLE: Shortest Node 22 Run-Length Encoder Wins
+# Tiny RLE
 
-186-byte Node run-length encoder: regex run collapsing over the input body.
+A golfed Node run-length encoder in just 186 bytes.
 
-Run: `node main.ts` — writes the entry line to `/output/entry.txt`.
+Run it with `node main.ts`. It takes the first file it finds in `/input`, drops that file's opening line, and run-length encodes the rest of the body: each maximal run of the same character becomes its count followed by the character itself. The result lands in `/output` under the same name with a `.out` suffix.
 
-[![make.fun · u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
-[![rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/YuanYcc/makefun-tiny-rle/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
-[![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/YuanYcc/makefun-tiny-rle/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
+For example, a body of `aaab` encodes to `3a1b` — three of one character, then one of the next.
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e).
+Built for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e).
+
+![badge](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)
